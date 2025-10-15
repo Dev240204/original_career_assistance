@@ -1,0 +1,19 @@
+<h2>Publish Result</h2>
+<%= if @result == :ok do %>
+  <p>Profile published successfully!</p>
+  <h3>Published Profile</h3>
+  <ul>
+    <li><strong>Name:</strong> <%= @review.modified_profile.name %></li>
+    <li><strong>Email:</strong> <%= @review.modified_profile.email %></li>
+    <li><strong>Mentor Name:</strong> <%= @review.mentor_name %></li>
+    <li><strong>Comments:</strong> <%= @review.comments %></li>
+    <li><strong>Approved:</strong> <%= @review.approved %></li>
+    <li><strong>Technical Skills:</strong> <%= Enum.join(@review.modified_profile.technical_skills, ", ") %></li>
+    <li><strong>Non-Technical Skills:</strong> <%= Enum.join(@review.modified_profile.non_technical_skills, ", ") %></li>
+  </ul>
+<% else %>
+  <p>Profile not approved. Cannot publish.</p>
+<% end %>
+<div class="nav">
+  <a href="/">Back to Home</a>
+</div>

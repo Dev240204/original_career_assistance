@@ -1,0 +1,307 @@
+[
+  {
+    "employee_code":1419,
+    "task_description":"Did unit testing of adding ability for executive users to invite advisors",
+    "task_name":"Unit Testing"
+  },
+  {
+    "employee_code":1419,
+    "task_description":"Reviewed PR and tested accordingly",
+    "task_name":"PR Review"
+  },
+  {
+    "employee_code":1419,
+    "task_description":"Worked on gathering the information for Jenkins user access of production deployment",
+    "task_name":"Jenkins User Access Of Production Deployment"
+  },
+  {
+    "employee_code":1419,
+    "task_description":"Worked on adding ability for executive users to invite advisors",
+    "task_name":"Add Ability For Executive Users To Invite Advisors"
+  },
+  {
+    "employee_code":1419,
+    "task_description":"Merged and deployed the code of modifying the profile names in backend on QA environment",
+    "task_name":"Merge And Deployment"
+  },
+  {
+    "employee_code":1419,
+    "task_description":"Attended a client call",
+    "task_name":"Client Call"
+  },
+  {
+    "employee_code":1419,
+    "task_description":"Worked on adding ability for executive users to invite advisors",
+    "task_name":"Add Ability For Executive Users To Invite Advisors"
+  },
+  {
+    "employee_code":1419,
+    "task_description":"Did integration testing on QA environment",
+    "task_name":"Integration Testing"
+  },
+  {
+    "employee_code":1419,
+    "task_description":"Worked on adding ability for executive users to invite advisors",
+    "task_name":"Add Ability For Executive Users To Invite Advisors"
+  },
+  {
+    "employee_code":1419,
+    "task_description":"Did unit testing of giving ability of deleting guest client to advisor and executive users",
+    "task_name":"Unit Testing"
+  },
+  {
+    "employee_code":1419,
+    "task_description":"Worked on giving ability of deleting guest client to advisor and executive users",
+    "task_name":"Give Ability Of Deleting Guest Client"
+  },
+  {
+    "employee_code":1419,
+    "task_description":"Merged and deployed the code of giving ability of deleting guest client to advisor and executive users on QA environment",
+    "task_name":"Merge And Deployment"
+  },
+  {
+    "employee_code":1419,
+    "task_description":"Did unit testing of giving ability of deleting guest client to advisor and executive users",
+    "task_name":"Unit Testing"
+  },
+  {
+    "employee_code":1419,
+    "task_description":"Merged and deployed the code of giving ability of deleting guest client to advisor and executive users on QA environment",
+    "task_name":"Merge And Deployment"
+  },
+  {
+    "employee_code":1419,
+    "task_description":"Worked on adding ability for executive users to invite advisors",
+    "task_name":"Add Ability For Executive Users To Invite Advisors"
+  },
+  {
+    "employee_code":1419,
+    "task_description":"Worked on giving ability of deleting guest client to advisor and executive users",
+    "task_name":"Give Ability Of Deleting Guest Client"
+  },
+  {
+    "employee_code":1419,
+    "task_description":"Worked on analyzing the use cases of same email re-use for multiple clients",
+    "task_name":"Same Email Re-use For Multiple Clients"
+  },
+  {
+    "employee_code":1419,
+    "task_description":"Connected with DevOps team for grafana monitoring",
+    "task_name":"Grafana Monitoring"
+  },
+  {
+    "employee_code":1419,
+    "task_description":"Worked on analyzing the use cases of same email re-use for multiple clients",
+    "task_name":"Same Email Re-use For Multiple Clients"
+  },
+  {
+    "employee_code":1419,
+    "task_description":"Worked on analyzing the use cases of same email re-use for multiple clients",
+    "task_name":"Same Email Re-use For Multiple Clients"
+  },
+  {
+    "employee_code":1419,
+    "task_description":"Attended a client call",
+    "task_name":"Client Call"
+  },
+  {
+    "employee_code":1419,
+    "task_description":"Worked on making list of db queries for deleting guest client",
+    "task_name":"Make List Of DB Queries"
+  },
+  {
+    "employee_code":1419,
+    "task_description":"Worked on analyzing the use cases of same email re-use for multiple clients",
+    "task_name":"Same Email Re-use For Multiple Clients"
+  },
+  {
+    "employee_code":1419,
+    "task_description":"Reviewed PR and tested accordingly",
+    "task_name":"PR Review"
+  },
+  {
+    "employee_code":1419,
+    "task_description":"Worked on adding Matt's IP address in whitelist of keycloak",
+    "task_name":"Whitelist Of Keycloak"
+  },
+  {
+    "employee_code":1419,
+    "task_description":"Worked on analyzing the use cases of same email re-use for multiple clients",
+    "task_name":"Same Email Re-use For Multiple Clients"
+  },
+  {
+    "employee_code":1419,
+    "task_description":"Attended a client call",
+    "task_name":"Client Call"
+  },
+  {
+    "employee_code":1419,
+    "task_description":"Merged and deployed the code of fixing pluralization in template variable",
+    "task_name":"Merge And Deployment"
+  },
+  {
+    "employee_code":1419,
+    "task_description":"Did integration testing on dev server",
+    "task_name":"Integration Testing"
+  },
+  {
+    "employee_code":1419,
+    "task_description":"Did unit testing of modifying the profile names in backend",
+    "task_name":"Unit Testing"
+  },
+  {
+    "employee_code":1419,
+    "task_description":"Did integration testing on dev server",
+    "task_name":"Integration Testing"
+  },
+  {
+    "employee_code":1419,
+    "task_description":"Merged and deployed the code of modifying the profile names in backend on dev server",
+    "task_name":"Merge And Deployment"
+  },
+  {
+    "employee_code":1419,
+    "task_description":"Worked on modifying the profile names in jenkins script and dev server",
+    "task_name":"Modify Profile Names"
+  },
+  {
+    "employee_code":1419,
+    "task_description":"Did unit testing of modifying the profile names in backend",
+    "task_name":"Unit Testing"
+  },
+  {
+    "employee_code":1419,
+    "task_description":"Merged and deployed the code of template changes on QA environment",
+    "task_name":"Merge And Deployment"
+  },
+  {
+    "employee_code":1419,
+    "task_description":"Did unit testing of modifying the profile names in backend",
+    "task_name":"Unit Testing"
+  },
+  {
+    "employee_code":1419,
+    "task_description":"Worked on modifying the profile names in backend",
+    "task_name":"Modify Profile Names"
+  },
+  {
+    "employee_code":1419,
+    "task_description":"Merged and deployed the code of production tickets on production environment",
+    "task_name":"Merge And Deployment"
+  },
+  {
+    "employee_code":1419,
+    "task_description":"Did integration testing on QA environment",
+    "task_name":"Integration Testing"
+  },
+  {
+    "employee_code":1419,
+    "task_description":"Attended a client call",
+    "task_name":"Client Call"
+  },
+  {
+    "employee_code":1419,
+    "task_description":"Reviewed PR and tested accordingly",
+    "task_name":"PR Review"
+  },
+  {
+    "employee_code":1419,
+    "task_description":"Worked on modifying the profile names in backend",
+    "task_name":"Modify Profile Names"
+  },
+  {
+    "employee_code":1419,
+    "task_description":"Worked on finding the root cause of prod db cpu utilization cloudwatch alarm being triggered",
+    "task_name":"Prod DB CPU Spike"
+  },
+  {
+    "employee_code":1419,
+    "task_description":"Attended a client call",
+    "task_name":"Client Call"
+  },
+  {
+    "employee_code":1419,
+    "task_description":"Worked on finding the root cause of prod db cpu utilization cloudwatch alarm being triggered",
+    "task_name":"Prod DB CPU Spike"
+  },
+  {
+    "employee_code":1419,
+    "task_description":"Worked on finding the root cause of prod db cpu utilization cloudwatch alarm being triggered",
+    "task_name":"Prod DB CPU Spike"
+  },
+  {
+    "employee_code":1419,
+    "task_description":"Worked on modifying the profile names in backend",
+    "task_name":"Modify Profile Names"
+  },
+  {
+    "employee_code":1419,
+    "task_description":"Attended a client call",
+    "task_name":"Client Call"
+  },
+  {
+    "employee_code":1419,
+    "task_description":"Worked on identifying the set of changes for modifying the profile names in backend",
+    "task_name":"Modify Profile Names"
+  },
+  {
+    "employee_code":1419,
+    "task_description":"Merged and deployed the code of removing edit and delete icons on plan notes for advisors on QA environment",
+    "task_name":"Merge And Deployment"
+  },
+  {
+    "employee_code":1419,
+    "task_description":"Did unit testing of removing edit and delete icons on plan notes for advisors",
+    "task_name":"Unit Testing"
+  },
+  {
+    "employee_code":1419,
+    "task_description":"Worked on modifying the profile names in backend",
+    "task_name":"Modify Profile Names"
+  },
+  {
+    "employee_code":1419,
+    "task_description":"Worked on removing edit and delete icons on plan notes for advisors",
+    "task_name":"Remove Edit And Delete Icons On Plan Notes"
+  },
+  {
+    "employee_code":1419,
+    "task_description":"Worked on finding the root cause of prod db cpu utilization cloudwatch alarm being triggered",
+    "task_name":"Prod DB CPU Spike"
+  },
+  {
+    "employee_code":1419,
+    "task_description":"Worked on making the list of liquibase scripts issues and suggestions",
+    "task_name":"Liquibase Scripts Issue"
+  },
+  {
+    "employee_code":1419,
+    "task_description":"Attended a client call",
+    "task_name":"Client Call"
+  },
+  {
+    "employee_code":1419,
+    "task_description":"Worked on fixing the issue of visual summary misalignment",
+    "task_name":"Visual Summary Misalignment"
+  },
+  {
+    "employee_code":1419,
+    "task_description":"Attended a training of spring AI",
+    "task_name":"Training"
+  },
+  {
+    "employee_code":1419,
+    "task_description":"Did unit testing of fixed issue of visual summary misalignment",
+    "task_name":"Unit Testing"
+  },
+  {
+    "employee_code":1419,
+    "task_description":"Merged and deployed the code of fixed issue of visual summary misalignment on QA environment",
+    "task_name":"Merge And Deployment"
+  },
+  {
+    "employee_code":1419,
+    "task_description":"Merged and deployed the code of fixed issue of visual summary misalignment on production environment",
+    "task_name":"Merge And Deployment"
+  }
+]

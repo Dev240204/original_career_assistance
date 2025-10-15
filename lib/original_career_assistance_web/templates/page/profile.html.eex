@@ -1,0 +1,28 @@
+<h2>Generated Skill Profile</h2>
+<ul>
+  <li><strong>Name:</strong> <%= @skill_profile.name %></li>
+  <li><strong>Email:</strong> <%= @skill_profile.email %></li>
+  <li><strong>Technical Skills:</strong> <%= Enum.join(@skill_profile.technical_skills, ", ") %></li>
+  <li><strong>Non-Technical Skills:</strong> <%= Enum.join(@skill_profile.non_technical_skills, ", ") %></li>
+</ul>
+<div class="nav">
+  <a href="/">Back</a>
+</div>
+<h3>Mentor Review</h3>
+<form action="/review" method="post">
+  <input type="hidden" name="_csrf_token" value="<%= Plug.CSRFProtection.get_csrf_token() %>">
+  <label for="mentor_name">Mentor Name:</label>
+  <input type="text" id="mentor_name" name="mentor_name" required>
+  <label for="technical_skills">Technical Skills:</label>
+  <input type="text" id="technical_skills" name="technical_skills" value="<%= Enum.join(@skill_profile.technical_skills, ", ") %>">
+  <label for="non_technical_skills">Non-Technical Skills:</label>
+  <input type="text" id="non_technical_skills" name="non_technical_skills" value="<%= Enum.join(@skill_profile.non_technical_skills, ", ") %>">
+  <label for="comments">Comments:</label>
+  <textarea id="comments" name="comments"></textarea>
+  <label for="approved">Approve Profile?</label>
+  <select id="approved" name="approved">
+    <option value="yes">Yes</option>
+    <option value="no">No</option>
+  </select>
+  <button type="submit"> Submit Review</button>
+</form>

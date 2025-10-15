@@ -1,0 +1,12 @@
+{
+  "name": "Shyama Shah",
+  "email": "shyama.shah@azilen.com",
+  "Technical Skills": ["Elixir", "Phoenix", "Ecto", "PostgreSQL", "Docker", "AWS"],
+  "Non-Technical Skills": ["Communication", "Teamwork", "Problem-Solving"],
+  "experience": [
+    {"role": "Software Engineer", "years": 3, "company": "Azilen"}
+  ],
+  "education": [
+    {"degree": "B.Tech", "field": "Computer Science", "year": 2020}
+  ]
+}
